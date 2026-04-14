@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Boka ditt rum på Borcelle och välj det alternativ som passar din vistelse bäst.">
+    <title>Boka</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="banner">
+            <img src="hotellbilder/logga.webp" alt="Borcelle" class="logo">
+            <img src="hotellbilder/hotellbild.webp" alt="Hotell" class="hotellbild">
+        </div>
+
+        <nav class="nav-desktop">
+            <div class="nav-mobile">
+                <a href="index.html">Välkommen</a>
+            </div>
+
+            <div class="desktop-links">
+                <a href="index.html">Välkommen</a>
+                <a href="boka.html">Boka</a>
+                <a href="hitta.html">Hitta hit</a>
+                <a href="kontakt.html">Kontakta oss</a>
+            </div>
+
+            <button id="menuBtn" aria-label="Meny">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        
+        </nav>
+
+        <div class="mobile-menu" id="mobileMenu">
+            <a href="boka.html">Boka</a>
+            <a href="hitta.html">Hitta hit</a>
+            <a href="kontakt.html">Kontakta oss</a>
+        </div>
+    </header>
+
+    <main>
+        <div class="Book">
+            <article class="card">
+
+                <!--Formulär för kunduppgifter, med required på det som behöver vara det-->
+                <h2>Boka</h2>
+                <form action="#" method="post" class="book-form">
+                    <div>
+                        <label for="firstname">Förnamn: </label>
+                        <input type="text" id="firstname" name="firstname" required>
+                    </div>
+
+                    <div>
+                        <label for="surname">Efternamn: </label>
+                        <input type="text" id="surname" name="surname" required>
+                    </div>
+
+                    <div>
+                        <label for="email">E-post: </label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+
+                    <div>
+                        <label for="phone">Telefonnummer: </label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+
+                    <div>
+                        <label for="wish">Önskemål: </label>
+                        <input type="text" id="wish" name="wish">
+                    </div>
+                </form>
+            </article>
+
+            <article class="card">
+
+                <!--Formulär för att välja rum, även submit-->
+                <h2>Välj rum</h2>
+                <form action="#" method="post" class="room-form">
+                <!--Meny med rum man kan välja-->
+                    <label for="room">Välj rum: </label>
+                    <select id="room" name="room">
+                        <option value="">Välj ett rum</option>
+                        <option value="single">Standardrum</option>
+                        <option value="double">Deluxerum</option>
+                        <option value="suite">Svit</option>
+                    </select>
+
+                    <div class="continue">
+                        <button type="submit">Fortsätt</button>
+                    </div>
+                </form>
+            </article>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>Borcelle  |  Storgatan 1  |  123 45 Storstad  |  012-345 67 89</p>
+    </footer>
+
+    <script>
+        const button=document.getElementById("menuBtn");
+        const menu=document.getElementById("mobileMenu");
+        button.addEventListener("click", function(){
+            if (menu.style.display === "flex"){
+                menu.style.display="none";
+            }
+            else {
+                menu.style.display="flex";
+            }
+        });
+    </script>
+</body>
+</html>

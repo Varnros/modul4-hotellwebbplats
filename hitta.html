@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Hitta till Borcelle med hjälp av adressuppgifter, kollektivtrafik och Google Maps.">
+    <title>Hitta oss</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="banner">
+            <img src="hotellbilder/logga.webp" alt="Borcelle" class="logo">
+            <img src="hotellbilder/hotellbild.webp" alt="Hotell" class="hotellbild">
+        </div>
+
+        <nav class="nav-desktop">
+            <div class="nav-mobile">
+                <a href="index.html">Välkommen</a>
+            </div>
+
+            <div class="desktop-links">
+                <a href="index.html">Välkommen</a>
+                <a href="boka.html">Boka</a>
+                <a href="hitta.html">Hitta hit</a>
+                <a href="kontakt.html">Kontakta oss</a>
+            </div>
+
+            <button id="menuBtn" aria-label="Meny">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        
+        </nav>
+
+        <div class="mobile-menu" id="mobileMenu">
+            <a href="boka.html">Boka</a>
+            <a href="hitta.html">Hitta hit</a>
+            <a href="kontakt.html">Kontakta oss</a>
+        </div>
+    </header>
+
+    <main>
+        <div class="Find">
+            <article class="card">
+
+                <!--Adress med information-->
+                <h2>Adress</h2>
+                <p>
+                    Storgatan 1, 123 45 Storstad
+                </p>
+
+                <!--Lista för tydlig struktur av extra information-->
+                <ul>
+                    <li>Två minuter gångavstånd till närmsta hållplats</li>
+                    <li>Åtta minuter ifrån centrum med spårvagn</li>
+                    <li>Parkering finns hos oss!</li>
+                </ul>
+            </article>
+
+            <article class="card">
+
+                <!--Bild som fungerar som klickbar länk, till google maps i en ny flik-->
+                <h2>Hitta oss via Google Maps</h2>
+                <div class="map-container">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d8351.100988273003!2d11.973003714113155!3d57.70900702955953!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1ssv!2sse!4v1776157923214!5m2!1ssv!2sse" 
+                        width="600" 
+                        height="450" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </article>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>Borcelle  |  Storgatan 1  |  123 45 Storstad  |  012-345 67 89</p>
+    </footer>
+
+    <script>
+        const button=document.getElementById("menuBtn");
+        const menu=document.getElementById("mobileMenu");
+        button.addEventListener("click", function(){
+            if (menu.style.display === "flex"){
+                menu.style.display="none";
+            }
+            else {
+                menu.style.display="flex";
+            }
+        });
+    </script>
+</body>
+</html>

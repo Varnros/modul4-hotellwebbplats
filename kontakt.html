@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Kontakta Borcelle för frågor om bokning, öppetider och övrig information om hotellet.">
+    <title>Kontakta oss!</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="banner">
+            <img src="hotellbilder/logga.webp" alt="Borcelle" class="logo">
+            <img src="hotellbilder/hotellbild.webp" alt="Hotell" class="hotellbild">
+        </div>
+
+        <nav class="nav-desktop">
+            <div class="nav-mobile">
+                <a href="index.html">Välkommen</a>
+            </div>
+
+            <div class="desktop-links">
+                <a href="index.html">Välkommen</a>
+                <a href="boka.html">Boka</a>
+                <a href="hitta.html">Hitta hit</a>
+                <a href="kontakt.html">Kontakta oss</a>
+            </div>
+
+            <button id="menuBtn" aria-label="Meny">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        
+        </nav>
+
+        <div class="mobile-menu" id="mobileMenu">
+            <a href="boka.html">Boka</a>
+            <a href="hitta.html">Hitta hit</a>
+            <a href="kontakt.html">Kontakta oss</a>
+        </div>
+    </header>
+
+    <main>
+        <div class="Contact">
+            <article class="card">
+
+                <!--Kontaktuppgifter-->
+                <h2>Kontakt uppgifter</h2>
+                <p>
+                    Telefon: 012-345 67 89 <br>
+                    E-post: hotell@email.com
+                </p>
+            </article>
+
+            <article class="card">
+
+                <!--Öppettider med information-->
+                <h2>Öppettider</h2>
+                <p>
+                    Vi har öppet dygnet runt, alla dagar i veckan. Så, vid minsta fundering, kontakta oss!
+                </p>
+            </article>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>Borcelle  |  Storgatan 1  |  123 45 Storstad  |  012-345 67 89</p>
+    </footer>
+
+    <script>
+        const button=document.getElementById("menuBtn");
+        const menu=document.getElementById("mobileMenu");
+        button.addEventListener("click", function(){
+            if (menu.style.display === "flex"){
+                menu.style.display="none";
+            }
+            else {
+                menu.style.display="flex";
+            }
+        });
+    </script>
+</body>
+</html>

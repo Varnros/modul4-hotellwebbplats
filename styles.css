@@ -1,0 +1,304 @@
+/*Återställer standardvärden*/
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/*Gör bilder block-baserade och så att de inte blir bredare än container*/
+img {
+    display: block;
+    max-width: 100%;
+}
+
+/*Grundinställningar*/
+body {
+    font-family: Arial, Arial, Helvetica, sans-serif;
+    background-color: #5a1f1f;
+    color: #111111;
+    line-height: 1.5;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/*Utrymme runt header*/
+.header {
+    padding: 0.5rem;
+}
+
+/*Banner med logga och hotellbild i två kolumner*/
+.banner {
+    display: grid;
+    grid-template-columns: 160px 1fr;
+    align-items: stretch;
+    margin-bottom: 0.5rem;
+}
+
+/*Storlek samt placering av logga*/
+.logo {
+    width: 100%;
+    height: 100px;
+    object-fit: cover;
+    background-color: #ffffff;
+}
+
+/*Storlek samt placering av hotellbild*/
+.hotellbild {
+    width: 100%;
+    height: 100px;
+    object-fit: cover;
+}
+
+.nav-desktop {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    background-color: #d6c29c;
+    padding: 1rem 1.2rem;
+    margin-bottom: 10px;
+}
+
+/*Utseende för länkar i navigationen*/
+.nav-desktop a {
+    color: #111111;
+    text-decoration: none;
+    font-size: 1rem;
+}
+
+/*Döljs i dekstop, visas i mobile*/
+.nav-mobile {
+    display: none;
+}
+
+/*Mellanrum mellan länkar i nav*/
+.desktop-links {
+    display: flex;
+    gap: 4rem;
+}
+
+/*Hamburgermeny som döljs i dekstop-läge*/
+#menuBtn {
+    display: none;
+    margin-left: auto;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+/*De tre strecken i hamburgermeny*/
+#menuBtn span {
+    display: block;
+    width: 25px;
+    height: 3px;
+    background-color: #111111;
+    margin: 5px 0;
+}
+
+/*Dropdown meny för mobile, gömd från början*/
+.mobile-menu {
+    display: none;
+    flex-direction: column;
+    background-color: #d6c29c;
+    margin-top: -0.8rem;
+    margin-bottom: 1rem;
+}
+
+/*Utseende för länkar i dropdown-menyn*/
+.mobile-menu a {
+    color: #111111;
+    text-decoration: none;
+    padding: 0.9rem 1rem;
+    border-top: 1px solid rgba(0, 0, 0, 0.2);
+}
+
+/*Main fyller ut återstående längd så att footer visas i botten*/
+main {
+    flex: 1;
+    padding: 0 0.5rem;
+}
+
+/*Gemensam grid-layout för sidornas huvudsektioner*/
+.Welcome, .Contact, .Book, .Find {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.5rem;
+}
+
+/*Grundstil för innehållskorten*/
+.card {
+    background-color: #d6c29c;
+    padding: 1.4rem 1.8rem;
+    min-height: 370px;
+}
+
+/*storlek för rubriker*/
+.card h1, .card h2 {
+    margin-bottom: 0.6rem;
+    font-size: 1.4rem;
+}
+
+/*storlek för paragrafer*/
+.card p {
+    font-size: 0.95rem;
+}
+
+.card ul {
+    margin-left: 30px;
+}
+
+/*bokningsformuläret byggs vertikalt*/
+.book-form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+}
+
+/*Varje rad i formuläret får label och input i två kolumner*/
+.book-form div {
+    display: grid;
+    grid-template-columns: 100px 1fr;
+    align-items: start;
+    gap: 0.8rem;
+}
+
+/*Storlek på etiketter*/
+.book-form label {
+    font-size: 1rem;
+}
+
+/*Gemensam layout för formulärfält*/
+.book-form input, .book-form textarea, .book-form select {
+    width: 100%;
+    padding: 0.4rem;
+    border: 1px solid #8c7a5a;
+    background-color: #f9f6ef;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 0.95rem;
+}
+
+/*Layout för textarea*/
+.book-form textarea {
+    min-height: 90px;
+    resize: vertical;
+}
+
+/*högra bokningsdelen byggs i kolumner för att trycka ner knappen*/
+.room-form {
+        display: flex;
+        flex-direction: column;
+        flex: 1;
+    }
+
+/*placerar knappen längst ner till höger*/
+.continue {
+        margin-top: auto;
+        display: flex;
+        justify-content: flex-end;
+        padding-top: 2rem;
+    }
+
+/*stil för fortsatt knapp*/    
+.continue button {
+    background-color: #ffffff;
+    color: #111111;
+    border: 1px solid #777777;
+    padding: 0.4rem 1rem;
+    cursor: pointer;
+    font-size: 0.95rem;
+}
+
+/*kartans storlek och utseende*/
+.map-container {
+    margin-top: 1rem;
+    width: 100%;
+    height: 220px;
+    border: 3px solid #5a1f1f;
+}
+
+.map-container iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+/*yttre utrymme runt footer*/
+.footer {
+    padding: 0.5rem;
+}
+
+/*stil på texten i footer*/
+.footer p {
+    background-color: #d6c29c;
+    text-align: center;
+    padding: 1rem;
+    font-size: 1rem;
+}
+
+/*Mobilanpassning*/
+@media (max-width: 768px) {
+
+    /*Mindre banner för mobile*/
+    .banner {
+        grid-template-columns: 80px 1fr;
+    }
+
+    .logo, .hotellbild {
+        height: 70px;
+    }
+
+    /*Anpassar navigering på mobile*/
+    .nav-desktop {
+        padding: 0.8rem 1rem;
+        justify-content: space-between;
+    }
+
+    /*döljer desktop-länkar på mobile*/
+    .desktop-links {
+        display: none;
+    }
+
+    /*visar mobile-navigering och hamburgermeny*/
+    .nav-mobile {
+        display: block;
+    }
+
+    #menuBtn {
+        display: block;
+    }
+
+    /*Byter från två kolumner till en, på grund av mobilens smalare skärmstorlek*/
+    .Welcome, .Contact, .Book, .Find {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+
+    /*Mindre bild på karta*/
+    .HGMap {
+        height: 160px;
+    }
+
+    /*mindre padding och mindre textstorlek*/
+    .card {
+        min-height: auto;
+        padding: 2rem 1.2rem;
+    }
+
+    .card h1, .card h2 {
+        font-size: 1.2rem;
+    }
+
+    .card p {
+        font-size: 0.9rem;
+    }
+
+    .map-container {
+        height: 160px;
+    }
+
+    .footer p {
+        font-size: 0.8rem;
+        padding: 0.8rem;
+    }
+}

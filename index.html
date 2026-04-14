@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Välkommen till Borcelle, ett hotell som erbjuder komfort, personlig service och en trivsam vistelse i centrala Storstad.">
+    <title>Hotell/Start-sida</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!--Banner med logga och bild-->
+    <header class="header">
+        <div class="banner">
+            <img src="hotellbilder/logga.webp" alt="Borcelle" class="logo">
+            <img src="hotellbilder/hotellbild.webp" alt="Hotell" class="hotellbild">
+        </div>
+
+        <!--Navigationsmeny-->
+        <nav class="nav-desktop">
+            <!--Navigationsmeny för mobil-->
+            <div class="nav-mobile">
+                <a href="index.html">Välkommen</a>
+            </div>
+
+            <!--Navigationslänkar för desktop-->
+            <div class="desktop-links">
+                <a href="index.html">Välkommen</a>
+                <a href="boka.html">Boka</a>
+                <a href="hitta.html">Hitta hit</a>
+                <a href="kontakt.html">Kontakta oss</a>
+            </div>
+
+            <!--Hamburgermeny, samt döpt knapp till meny för accessability-->
+            <button id="menuBtn" aria-label="Meny">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        
+        </nav>
+
+        <!--Mobil meny-->
+        <div class="mobile-menu" id="mobileMenu">
+            <a href="boka.html">Boka</a>
+            <a href="hitta.html">Hitta hit</a>
+            <a href="kontakt.html">Kontakta oss</a>
+        </div>
+    </header>
+
+    <main>
+        <div class="Welcome">
+            <!--Kort 1-->
+            <article class="card">
+                <h2>Välkommen!</h2>
+                <p>
+                    till Borcelle, ett hotell som erbjuder en unik och minnesvärd upplevelse för alla våra gäster. Vi är stolta över att kunna erbjuda en kombination av lyx, komfort och personlig service i en vacker och avkopplande miljö. Oavsett om du är här för affärer eller nöje, så har vi allt du behöver för att göra din vistelse så bekväm och njutbar som möjligt.
+                </p>
+            </article>
+
+            <!--Kort 2-->
+            <article class="card">
+                <h2>Om oss</h2>
+                <p>
+                    Borcelle grundades med visionen att skapa en plats där gästerna kan känna sig som hemma, samtidigt som de får uppleva det bästa av vad vår stad har att erbjuda. Vårt hotell är beläget i hjärtat av staden, vilket gör det enkelt för våra gäster att utforska de många sevärdheterna, restaurangerna och shoppingmöjligheterna som finns i närheten. Vi strävar efter att erbjuda en personlig och varm atmosfär där varje gäst känner sig välkommen och uppskattad.
+                </p>
+            </article>
+        </div>
+    </main>
+
+    <!--Fotnot med allmän info-->
+    <footer class="footer">
+        <p>Borcelle  |  Storgatan 1  |  123 45 Storstad  |  012-345 67 89</p>
+    </footer>
+
+    <script>
+        //Hämtar knapp och meny från DOM
+        const button=document.getElementById("menuBtn");
+        const menu=document.getElementById("mobileMenu");
+
+        //Växlar visning av mobilmenyn vid klick
+        button.addEventListener("click", function(){
+            if (menu.style.display === "flex"){
+                menu.style.display="none"; //Dölj
+            }
+            else {
+                menu.style.display="flex"; //Visa
+            }
+        });
+    </script>
+</body>
+</html>
